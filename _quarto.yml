@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: docs
+  preview:
+    port: 4200
+    browser: true
+
+website:
+  title: "Jérémie ohanessian"
+  description: "Portfolio et Blog"
+  site-url: https://votre-site.com
+  
+  navbar:
+    background: "#1a365d"
+    collapse: false
+    right:
+      - text: "{{< iconify academicons:hal >}} Publications & communications"
+        href: https://cv.hal.science/jeremie-ohanessian
+      - text: "{{< iconify bi envelope >}} Email"
+        href: mailto:votre@jeremie.science@gmail.com
+      - text: "{{< iconify simple-icons:researchgate >}}"
+        href: https://www.researchgate.net/profile/Jeremie-Ohanessian
+      - icon: linkedin
+        href: https://www.linkedin.com/in/j%C3%A9r%C3%A9mie-ohanessian-3587a21b7
+      - icon: github
+        href: https://github.com/Jeremieohan
+  page-footer:
+    border: true
+    
+    center: "&#169; 2025 Jérémie Ohanessian.<br><small>Contenu sous licence [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/).<br>Code sous licence [**MIT License**](LICENSE)</small>"
+    background: light
+
+format:
+  html:
+    theme:
+      light: [cosmo]
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
+
+editor: visual
