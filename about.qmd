@@ -6,7 +6,6 @@ toc-location: left
 toc-depth: 3
 ---
 
-
 ## Parcours académique {#diplomes}
 
 ### Doctorat en Écotoxicologie, Biodiversité, Écosystèmes
@@ -14,6 +13,7 @@ toc-depth: 3
 *École doctorale [SIReNa](https://doctorat.univ-lorraine.fr/fr/les-ecoles-doctorales/sirena)*
 
 ::: {style="text-align: justify;"}
+
 **Intitulé** : Chronologie des effets et des réactions chez *Daphnia magna* exposée au dibutyl phtalate : de la modification de l'expression des gènes aux répercussions sur les traits d'histoire de vie des organismes
 
 **Encadrement** : Élise Billoir, Sophie Prud'homme, Vincent Felten  
@@ -23,26 +23,36 @@ toc-depth: 3
 ### Master Risques et Environnement
 **2020 - 2022 | [Université de Reims Champagne-Ardenne](https://www.univ-reims.fr/)**  
 *Parcours Biodiversité, Santé-Environnement*
+
 ::: {style="text-align: justify;"}
+
 Formation en écotoxicologie, biosurveillance environnementale et gestion de projets en contexte professionnel. Enseignements sur les effets et le devenir des polluants dans les matrices environnementales, évaluation des risques écotoxicologiques, biostatistique, cartographie, contextes réglementaires, management de projets et communication.
+
 :::
 
 ### Licence Sciences de la Vie
 **2016 - 2020 | [Université Côte d'Azur](https://univ-cotedazur.fr/), Nice**  
 *Parcours Biologie des Organismes et Écosystèmes*
+
 ::: {style="text-align: justify;"}
+
 Formation spécialisée en biologie des organismes et interactions organisme-environnement. Enseignements : écologie, introduction à l'écotoxicologie, physiologie comparée, endocrinologie comparée, biologie comportementale, évolution et adaptations biologiques, biostatistiques et physiologie animale.
+
 ::: 
 
 ## Thèse de doctorat {#these}
 J'ai réalisé ma thèse au [Laboratoire Interdisciplinaire des Environnements Continentaux (LIEC)](https://liec.univ-lorraine.fr/) à Metz
+
 ::: {style="text-align: justify;"}
+
 **La Chronologie des effets et des réactions chez *Daphnia magna* exposée au dibutyl phtalate : de la modification de l'expression des gènes aux répercussions sur les traits d'histoire de vie des organismes**
+
 ::: 
 
 
 ### Résumé
 ::: {style="text-align: justify;"}
+
 Le dibutyl phtalate (DBP), fréquemment détecté dans les milieux dulçaquicoles, est un additif chimique notamment utilisé pour améliorer la flexibilité et la résistance des plastiques. Malgré son omniprésence dans l'environnement et sa toxicité avérée chez les vertébrés, ses impacts et mécanismes d'action chez les invertébrés aquatiques restent largement méconnus. Dans ce contexte, l'objectif de cette thèse était d'investiguer la chronologie des effets du DBP chez *Daphnia magna* en associant des approches transcriptomique, physiologique et individuelle (traits d'histoire de vie). 
 
 Pour cela, nous avons déployé plusieurs expérimentations de laboratoire, en exposant les individus à une même gamme de concentration, et en veillant à synchroniser leurs stades de développement. L'utilisation de modèles dose-réponse (transcriptomique ; 8 temps d'exposition) et temps-dose-réponse (DEBtox : traits d'histoire de vie) a permis une analyse simultanée des réponses observées aux différents temps et concentrations d'exposition. 
@@ -50,6 +60,7 @@ Pour cela, nous avons déployé plusieurs expérimentations de laboratoire, en e
 Au niveau individuel, les résultats obtenus ont mis en évidence des effets précoces et marqués du DBP, à des concentrations environnementales, avec une réduction de la croissance impactant la reproduction et in fine la dynamique de population des daphnies. L'approche transcriptomique a révélé que l'exposition au DBP induisait des perturbations en lien avec le métabolisme énergétique et la signalisation hormonale de ces crustacés. Les fragments d'information apportés par chaque point temporel ont permis de formaliser des hypothèses quant aux modes d'action moléculaires du DBP. Ces dernières ont été affinées au moyen de mesures physiologiques, questionnant les liens entre perturbations moléculaires et réponses individuelles. 
 
 Les travaux de cette thèse soulignent l'importance de la fenêtre d'exposition embryonnaire, l'intérêt de suivre des effets à différents temps et concentrations d'exposition, à plusieurs niveaux d'organisation biologique, mais permettent également de discuter de la variabilité inter-expérimentation observée. Notre approche multi-niveaux et temps-dose-réponse constitue un cadre novateur pour mieux comprendre les effets et modes d'action des contaminants et d'améliorer l'évaluation des risques écotoxicologiques.
+
 :::
 
 
@@ -57,21 +68,25 @@ Les travaux de cette thèse soulignent l'importance de la fenêtre d'exposition 
 
 #### Écotoxicologie expérimentale & organismes aquatiques
 ::: {style="text-align: justify;"}
+
 Mes travaux de thèse m'ont permis d'acquérir une solide maîtrise de l'élevage, de la manipulation et de la physiologie d'un invertébré modèle *Daphnia magna*, incluant la synchronisation des stades de développement, pour la conduite d'expérimentations chroniques et intergénérationnelles.
 
 J'ai conçu, organisé et réalisé des expérimentations complexes, incluant le développement des designs expérimentaux, la gestion quotidienne des systèmes d’exposition et la collecte des données. Ces expérimentations visaient à évaluer les effets d'un contaminant à travers une batterie de mesures complémentaires à différents niveaux d'organisation biologique : du niveau moléculaire (transcriptomique) au niveau individuel, traits d'histoire de vie (survie, croissance, reproduction), en passant par des mesures physiologiques (respirométrie) et biochimiques (activités enzymatiques, dosages lipidiques et protéiques).
 
 L'ensemble de ce travail a permis d'établir la chronologie des effets du DBP et d’étudier leur propagation entre les niveaux d'organisation biologique, grâce à une approche multi-échelle intégrant différentes concentrations et fenêtres d'exposition. Sur le plan méthodologique, ces travaux ont mis en lumière l'importance de prendre en compte les différentes sources de variabilité pouvant influencer la propagation des effets toxiques. Ce travail m'a permis de développer une compréhension mécanistique des effets du contaminant : des modes d'action moléculaires jusqu'aux répercussions apicales, et la capacité à prendre en compte la variabilité biologique dans l'interprétation des résultats.
+
 :::
 
 #### Traitement de données, modélisation & biostatistiques
 ::: {style="text-align: justify;"}
+
 L'ensemble des expérimentations réalisées ont produit une quantité de données conséquente, ce qui m'a permis de développer une expertise dans l'analyse, la gestion et le traitement statistique de jeux de données variés, depuis l'acquisition comme par analyse d'image sous **ImageJ/Fiji** jusqu'au traitement sous **R/RStudio**.
 
 
 La modélisation a constitué un apport important dans mes travaux. L'application de la modélisation mécaniste **DEBtox** (Dynamic Energy Budget) a permis d'aller au-delà de la simple description des effets observés, en identifiant le mode d'action physiologique (pMOA) le plus probable du DBP. Un modèle matriciel de population a également été appliqué afin de projeter les effets au niveau individuel à l'échelle de la population. L'analyse des données moléculaires a été réalisée à l'aide des outils spécifiques **DRomics** en raison de la nature dose-réponse des données.
 
 Enfin, dans un objectif de traçabilité et de reproductibilité, j'utilise l'outil de reporting **Quarto** pour l'ensemble de mes flux de travail. Cet outil open-source permet de combiner code, résultats, figures et interprétations dans un document unique et reproductible, garantissant ainsi la transparence et la traçabilité des analyses produites.
+
 ::: 
 
 
@@ -83,6 +98,7 @@ Mon parcours doctoral m'a conduit à travailler au sein d'un environnement pluri
 Cette capacité à travailler avec d'autres s'est également exprimée dans le co-encadrement de stagiaires de Master, pour lesquels j'ai assuré la transmission de savoir-faire expérimentaux, le suivi scientifique et méthodologique ainsi que l'accompagnement rédactionnel.
 
 Je dispose par ailleurs de capacités de valorisation scientifique en français et en anglais, à l'écrit comme à l'oral, comme en témoignent mes communications dans des congrès nationaux et internationaux.
+
 :::
 ## Autres expériences de recherche {#experiences}
 
@@ -93,8 +109,11 @@ Je dispose par ailleurs de capacités de valorisation scientifique en français 
 **Sujet** : Évaluation des impacts intergénérationnels du dibutyl phtalate sur les traits d'histoire de vie de *D. magna*
 
 **Encadrement** : Élise Billoir, Sophie Prud'homme, Vincent Felten
+
 ::: {style="text-align: justify;"}
+
 Ce stage m'a introduit à la biologie et à la physiologie de *Daphnia magna* comme organisme modèle en écotoxicologie, ainsi qu'aux problématiques liées aux effets des phtalates. J'y ai développé mes premières compétences dans la conception et la conduite d'expérimentations chroniques. Ces expérimentations visaient à évaluer les effets intergénérationnels du DBP sur les traits d'histoire de vie de la génération exposée et de sa descendance.
+
 ::: 
 
 ### Stage de Master 1
@@ -103,7 +122,9 @@ Ce stage m'a introduit à la biologie et à la physiologie de *Daphnia magna* co
 **Sujet** : Optimisation d'un protocole d'extraction d'ADN pour la détection et la quantification de trois protozoaires zoonotiques sur salmonidés et application à l'omble de fontaine (*Salvelinus fontinalis*) des îles Kerguelen
 
 **Encadrement** : Aurélie Bigot-Clivot, Marie-Lazarine Poulle
+
 ::: {style="text-align: justify;"}
+
 Ce stage portait sur la détection et la quantification de trois protozoaires zoonotiques, *Toxoplasma gondii*, *Cryptosporidium parvum* et *Giardia duodenalis*, dans les tissus de salmonidés des îles Kerguelen. J'ai travaillé sur l’optimisation et la comparaison de deux protocoles d'extraction ADN sur différents types de tissus de poissons (muscle, branchies, foie, rate). Ces travaux m'ont permis de me familiariser avec les approches de biologie moléculaire appliquées à la détection de protozoaires zoonotiques.
 ::: 
 
@@ -120,6 +141,7 @@ Au cours de mon doctorat, j'ai assuré environ **20h de vacations d'enseignement
 - **Tutorat : Molécules de la vie & Diversité du Vivant Animal** 24h Licence 1
 
 ### Encadrement de stagiaires
+
 ::: {style="text-align: justify;"}
 
 Au cours de mon doctorat, j'ai co-encadré **cinq stages de Master**, couvrant la formation expérimentale, le transfert de savoir-faire techniques, le suivi bibliographique et méthodologique, jusqu'à l'accompagnement rédactionnel et la participation aux jurys de soutenance.
@@ -138,6 +160,7 @@ Au cours de mon doctorat, j'ai co-encadré **cinq stages de Master**, couvrant l
 
 
 ## Activités de médiation scientifique {#mediation}
+
 ::: {style="text-align: justify;"}
 
 Au-delà de la recherche et de l'enseignement académique, je me suis également investi dans la diffusion des connaissances scientifiques auprès du grand public.
